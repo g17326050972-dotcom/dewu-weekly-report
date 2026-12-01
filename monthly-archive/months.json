@@ -11,6 +11,18 @@
       "pending": 3132,
       "orders": 542,
       "discountRoi": 3.73
+    },
+    {
+      "id": "202611",
+      "label": "2026年11月",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "snapshot": "2026-12-01",
+      "raw": 102347.0,
+      "effective": 67170.0,
+      "pending": 872.0,
+      "orders": 347,
+      "discountRoi": 3.02
     }
   ]
 }

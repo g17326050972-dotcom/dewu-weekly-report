@@ -4,6 +4,7 @@
 
 - [打开周报网站](https://dewu-weekly-report.pages.dev/)
 - [打开独立月报归档](https://dewu-weekly-report.pages.dev/months/)
+- [2026年11月月报](https://dewu-weekly-report.pages.dev/months/202611/)
 - [2026年10月月报](https://dewu-weekly-report.pages.dev/months/202610/)
 - [下载周报项目](https://github.com/g17326050972-dotcom/dewu-weekly-report/archive/refs/heads/main.zip)
 
@@ -33,7 +34,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 
 本仓库仅包含已公开的周报及汇总；不存放原始订单、客户资料、成本工作簿、登录凭据或云站点部署身份。原得物运营 SOP 仓库中的周报副本作为历史归档，本仓库是后续周报维护入口。
 
-最近更新：2026-11-30。仓库未附开源许可证；公开可查看不等于授予任意再使用许可。
+最近更新：2026-12-01。仓库未附开源许可证；公开可查看不等于授予任意再使用许可。
 
 ## 月报归档
 
