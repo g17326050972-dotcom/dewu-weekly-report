@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "weeks": [
     {
       "id": "20260831-0906",
@@ -221,6 +221,26 @@
       "productVisits": 1105,
       "created": 0,
       "accepted": 13
+    },
+    {
+      "id": "20261130-1206",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "week": 49,
+      "snapshot": "2026-12-07",
+      "raw": 18021.0,
+      "orders": 66,
+      "effective": 12782.0,
+      "basis": "订单与售后核对；含售后处理中金额",
+      "pending": 0,
+      "adSpend": 1620.44,
+      "discountRoi": 2.05,
+      "visitors": 20310,
+      "exposure": 23608,
+      "reads": 3632,
+      "productVisits": 1020,
+      "created": 0,
+      "accepted": 9
     }
   ]
 }
